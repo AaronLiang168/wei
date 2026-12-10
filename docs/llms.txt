@@ -1,0 +1,10 @@
+# Aaron Liang (梁巍)
+
+> Bilingual professional knowledge profile; self-reported, with independent evidence pending.
+
+## Pages
+- [Home](./index.html): personal introduction
+- [Knowledge profile](./knowledge.html): bilingual identity and project FAQ
+- [Person graph](./person.jsonld): structured JSON-LD
+
+This index does not guarantee search engine or AI inclusion.
