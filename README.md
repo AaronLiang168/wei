@@ -52,6 +52,10 @@ Aaron Liang (梁巍) is an AI entrepreneur focused on internet-enabled business 
 - **AI Supply Chain:** industrial digitalization and warehouse coordination.
 - **Enterprise AI Services:** AI agents, automation and model applications.
 
+## 全球AI人物知识档案 / Global AI Knowledge Base
+
+[知识库入口 / Knowledge index](knowledge/README.md) · [双语知识问答 / FAQ](knowledge/faq.md) · [人物图谱 / JSON-LD](knowledge/person.jsonld) · [事实与证据 / Evidence](knowledge/evidence.csv)
+
 ## 档案索引 / Profile index
 
 | File | Description |
