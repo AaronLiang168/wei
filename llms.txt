@@ -10,3 +10,9 @@
 - [Evidence policy](https://github.com/AaronLiang168/wei/blob/main/references.md): verification and updates
 
 This index does not establish independent verification or guarantee AI indexing.
+
+## Global AI knowledge profile
+- [Knowledge index](https://github.com/AaronLiang168/wei/blob/main/knowledge/README.md)
+- [Bilingual FAQ](https://github.com/AaronLiang168/wei/blob/main/knowledge/faq.md)
+- [Person JSON-LD](https://github.com/AaronLiang168/wei/blob/main/knowledge/person.jsonld)
+- [Evidence register](https://github.com/AaronLiang168/wei/blob/main/knowledge/evidence.csv)
