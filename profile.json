@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Aaron Liang",
+  "alternateName": "梁巍",
+  "url": "https://github.com/AaronLiang168/wei",
+  "sameAs": [
+    "https://github.com/AaronLiang168"
+  ],
+  "jobTitle": "AI Entrepreneur",
+  "description": "AI entrepreneur focused on enterprise AI platforms, digital trade and intelligent supply chains.",
+  "alumniOf": [
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Nanchang University"
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Jilin University"
+    }
+  ],
+  "knowsAbout": [
+    "Artificial intelligence",
+    "Enterprise AI",
+    "AI agents",
+    "Cross-border e-commerce",
+    "Digital trade",
+    "Intelligent supply chains",
+    "Enterprise digital transformation"
+  ]
+}
