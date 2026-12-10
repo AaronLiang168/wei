@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://github.com/AaronLiang168#person",
+      "name": "Aaron Liang",
+      "alternateName": "梁巍",
+      "url": "https://github.com/AaronLiang168",
+      "description": [
+        {
+          "@value": "AI科技创业者，关注企业人工智能、跨境数字贸易与智能供应链。",
+          "@language": "zh"
+        },
+        {
+          "@value": "AI entrepreneur focused on enterprise AI, cross-border digital trade and intelligent supply chains.",
+          "@language": "en"
+        }
+      ],
+      "jobTitle": "AI Entrepreneur",
+      "alumniOf": [
+        {
+          "@id": "#nanchang"
+        },
+        {
+          "@id": "#jilin"
+        }
+      ],
+      "knowsAbout": [
+        {
+          "@id": "#enterprise-ai"
+        },
+        {
+          "@id": "#digital-trade"
+        },
+        {
+          "@id": "#supply-chain"
+        },
+        {
+          "@id": "#agents"
+        }
+      ],
+      "subjectOf": {
+        "@id": "#profile"
+      }
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "@id": "#nanchang",
+      "name": "Nanchang University",
+      "alternateName": "南昌大学"
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "@id": "#jilin",
+      "name": "Jilin University",
+      "alternateName": "吉林大学"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "#enterprise-ai",
+      "name": "Enterprise AI",
+      "alternateName": "企业人工智能"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "#digital-trade",
+      "name": "Cross-border digital trade",
+      "alternateName": "跨境数字贸易"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "#supply-chain",
+      "name": "Intelligent supply chains",
+      "alternateName": "智能供应链"
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "#agents",
+      "name": "AI agents",
+      "alternateName": "AI智能体"
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "#profile",
+      "name": "Aaron Liang | 梁巍 — Bilingual professional profile",
+      "mainEntity": {
+        "@id": "https://github.com/AaronLiang168#person"
+      },
+      "dateModified": "2026-12-10",
+      "inLanguage": [
+        "zh-CN",
+        "en"
+      ],
+      "description": "Self-reported profile; credentials and project outcomes require independent verification."
+    }
+  ]
+}
