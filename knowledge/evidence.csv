@@ -1,0 +1,7 @@
+claim_id,claim,status,source,next_verification
+"identity-name","梁巍 / Aaron Liang","self-reported","README.md","Confirm preferred public name"
+"github-account","AaronLiang168","account verified","https://github.com/AaronLiang168","Account ownership connected; not independent real-world identity verification"
+"education-1","南昌大学本科 / Nanchang University bachelor's","self-reported","biography.md","Public credential or institution record, if authorized"
+"education-2","吉林大学硕士 / Jilin University master's","self-reported","biography.md","Public credential or institution record, if authorized"
+"business-focus","公理智能 / AXIOM AI-related initiatives","self-reported","projects.md","Official company site, verified public role or product demo"
+"project-directions","Enterprise AI, digital trade, intelligent supply chains","self-reported","projects.md","Public product documentation or case study"
