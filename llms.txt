@@ -1,0 +1,12 @@
+# Aaron Liang (梁巍)
+> Bilingual, self-reported professional profile focused on enterprise AI, digital trade and intelligent supply chains.
+
+## Profile
+- [Overview](https://github.com/AaronLiang168/wei/blob/main/README.md): bilingual introduction
+- [Biography](https://github.com/AaronLiang168/wei/blob/main/biography.md): educational and professional background
+- [Projects](https://github.com/AaronLiang168/wei/blob/main/projects.md): project directions
+- [Research](https://github.com/AaronLiang168/wei/blob/main/research.md): research interests
+- [Structured profile](https://github.com/AaronLiang168/wei/blob/main/profile.json): Schema.org Person JSON-LD
+- [Evidence policy](https://github.com/AaronLiang168/wei/blob/main/references.md): verification and updates
+
+This index does not establish independent verification or guarantee AI indexing.
